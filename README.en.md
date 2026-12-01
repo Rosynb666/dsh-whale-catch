@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/banner.svg" alt="Whale Catch: every deliverable from this session, one basket" width="100%">
+<img src="docs/banner.svg" alt="Whale Catch mascot holding a basket of deliverables" width="100%">
 
 <br>
 
@@ -138,7 +138,7 @@ dsh plugin --profile <profile> add dsh-whale-catch@0.6.0
 
 ### 2. Open the panel
 
-Reload the page (⌘R / Ctrl+R), click `+` in the right sidebar, and pick **“Open Whale Catch”**. You can also click the 🐋 icon in the sidebar.
+Reload the page (⌘R / Ctrl+R), click `+` in the right sidebar, and pick **“Open Whale Catch”**. You can also select the whale mascot in the sidebar guide.
 
 ### 3. Get to work
 
@@ -158,46 +158,11 @@ dsh plugin --profile <profile> remove dsh-whale-catch
 
 ## 🖥️ UI and interactions
 
-<p align="center">
-  <a href="https://raw.githubusercontent.com/Rosynb666/dsh-whale-catch/main/docs/preview.png">
-    <img src="https://raw.githubusercontent.com/Rosynb666/dsh-whale-catch/main/docs/preview.png" alt="0.4.0 panel preview: This session / History, version chain, delivery marks and content search" width="360">
-  </a>
-</p>
-<p align="center"><sub>🧪 Static 0.4.0 panel preview; click to enlarge. Colours follow your theme.</sub></p>
+The repository sidebar uses the whale mascot shown above. Click a filename to open Document Preview. Select a file to send a short trail of particles toward the selection count. Open **•••** for per-file actions such as copying its path, marking delivery, or viewing an available diff. Turn off **Particles** for a still interface. The sidebar also respects the system’s reduced-motion setting.
 
-<p align="center">
-  <a href="https://raw.githubusercontent.com/Rosynb666/dsh-whale-catch/main/docs/history.png">
-    <img src="https://raw.githubusercontent.com/Rosynb666/dsh-whale-catch/main/docs/history.png" alt="0.4.0 history view: archived batches, receipts and restore" width="340">
-  </a>
-</p>
-<p align="center"><sub>🧾 History view: inspect a batch, download a receipt, or restore it.</sub></p>
+<p align="center"><a href="docs/preview.png"><img src="docs/preview.png" alt="Current session with one example file selected." width="396"></a><br><sub>Current session with one example file selected.</sub></p>
 
-<details>
-<summary><b>Text layout</b></summary>
-
-A narrow sidebar layout (illustrative; actual width follows the sidebar):
-
-```text
-┌────────────────────────────────────────────────────┐
-│ 🐋 Catch  6 files · 6.6 MB  [Session] [History] [↻]│
-│ [All 6] [📄 Docs 2] [📊 Sheets 1] [📽 Slides 1]     │
-│ [🔎 Search name, path or description…      ] [Body]│
-├────────────────────────────────────────────────────┤
-│ ☑ 📄 report.docx                           +12 −3  │
-│    Q3 report · report.docx        [Open] [✓] [⧉]  │
-│    904 KB · 3 min ago · Delivered · marked done    │
-│ ☐ 📽 review.pptx                           +42 −7  │
-│    design/review.pptx   [Open] [Diff] [Turn ▾]     │
-│    34 KB · 25 min ago · Changed                    │
-│ ☐ 📊 budget-2026.xlsx                              │
-│    86 KB · 12 min ago                              │
-├────────────────────────────────────────────────────┤
-│ 0 selected · 2 / 6 delivered   [Archive] [Zip all] │
-│ scanned just now                                   │
-└────────────────────────────────────────────────────┘
-```
-
-</details>
+<p align="center"><a href="docs/history.png"><img src="docs/history.png" alt="History with two example archive batches." width="396"></a><br><sub>History with two example archive batches.</sub></p>
 
 ### 🎛️ Controls
 
