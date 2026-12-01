@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/banner.svg" alt="深海鱼篓 · Whale Catch：本场会话的交付物，自己游进篮子" width="100%">
+<img src="docs/banner.svg" alt="深海鱼篓 Whale Catch，鲸鱼娘抱着文件篮" width="100%">
 
 <br>
 
@@ -147,7 +147,7 @@ dsh plugin --profile <profile> add dsh-whale-catch@0.6.0
 
 ### 2. 打开面板
 
-刷新页面（⌘R / Ctrl+R），右侧栏点 `+`，在引导页里选 **「打开深海鱼篓」**；也可以直接点侧栏里的 🐋 图标。
+刷新页面（⌘R / Ctrl+R），右侧栏点 `+`，在引导页里选 **「打开深海鱼篓」**；也可以点击引导页的鲸鱼娘图标。
 
 ### 3. 开始干活
 
@@ -167,46 +167,11 @@ dsh plugin --profile <profile> remove dsh-whale-catch
 
 ## 🖥️ 界面与交互
 
-<p align="center">
-  <a href="https://raw.githubusercontent.com/Rosynb666/dsh-whale-catch/main/docs/preview.png">
-    <img src="https://raw.githubusercontent.com/Rosynb666/dsh-whale-catch/main/docs/preview.png" alt="0.4.0 面板预览：本次 / 历史、版本链、交付勾选与内容搜索" width="360">
-  </a>
-</p>
-<p align="center"><sub>🧪 0.4.0 面板静态预览，点图看大图；实际配色跟随主题。</sub></p>
+点击文件名可以直接预览。勾选文件时，光点会飞向底部的已选数量。行尾的 **•••** 可以复制路径、标记交付，也能查看该文件已有的差异和版本。点鲸鱼娘会冒出气泡，ZIP 准备好时会出现水纹。需要安静阅读时可以关闭「粒子动效」，面板也会遵循系统的减弱动态效果设置。
 
-<p align="center">
-  <a href="https://raw.githubusercontent.com/Rosynb666/dsh-whale-catch/main/docs/history.png">
-    <img src="https://raw.githubusercontent.com/Rosynb666/dsh-whale-catch/main/docs/history.png" alt="0.4.0 历史视图：归档批次、回执与还原" width="340">
-  </a>
-</p>
-<p align="center"><sub>🧾 历史视图：每个归档批次都能看详情、下回执、还原。</sub></p>
+<p align="center"><a href="docs/preview.png"><img src="docs/preview.png" alt="本次会话，已选中一份示例文件。" width="396"></a><br><sub>本次会话，已选中一份示例文件。</sub></p>
 
-<details>
-<summary><b>文本版布局</b></summary>
-
-窄栏布局示意（实际宽度随侧栏变化）：
-
-```text
-┌────────────────────────────────────────────────────┐
-│ 🐋 鱼篓   6 条鱼 · 6.6 MB   [本次] [历史]  [刷新]  │
-│ [全部 6] [📄 文档 2] [📊 表格 1] [📽 演示 1]        │
-│ [🔎 搜索文件名、路径或描述…              ] [内容]  │
-├────────────────────────────────────────────────────┤
-│ ☑ 📄 项目周报.docx                         +12 −3  │
-│    第三季度周报 · 周报.docx       [预览] [✓] [⧉]  │
-│    904 KB · 3 分钟前 · 交付 · 已交付               │
-│ ☐ 📽 评审材料.pptx                         +42 −7  │
-│    设计/评审材料.pptx     [预览] [差异] [查看轮次] │
-│    34 KB · 25 分钟前 · 改动                        │
-│ ☐ 📊 预算表-2026.xlsx                              │
-│    86 KB · 12 分钟前                               │
-├────────────────────────────────────────────────────┤
-│ 已选 0 项 · 已交付 2 / 6      [归档] [全部打包]    │
-│ 扫描于 刚刚                                        │
-└────────────────────────────────────────────────────┘
-```
-
-</details>
+<p align="center"><a href="docs/history.png"><img src="docs/history.png" alt="历史视图，展示两个示例归档批次。" width="396"></a><br><sub>历史视图，展示两个示例归档批次。</sub></p>
 
 ### 🎛️ 控件速查
 

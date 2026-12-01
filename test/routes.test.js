@@ -124,13 +124,18 @@ async function makeStore(dir, extra) {
   }
 }
 
-test('ping 与 basket 返回统一信封', async (t) => {
+test('宿主提供随包图标，ping 与 basket 返回统一信封', async (t) => {
   const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'whale-routes-'))
   const server = await serve(await makeStore(dir))
   t.after(async () => {
     await server.close()
     await fs.rm(dir, { recursive: true, force: true })
   })
+
+  const mascot = await fetch(server.base + 'mascot.svg')
+  assert.equal(mascot.status, 200)
+  assert.equal(mascot.headers.get('content-type'), 'image/svg+xml')
+  assert.equal(await mascot.text(), await fs.readFile(new URL('../icon.svg', import.meta.url), 'utf8'))
 
   const ping = await fetch(`${server.base}ping`).then((r) => r.json())
   assert.equal(ping.ok, true)
