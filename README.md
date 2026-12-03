@@ -96,6 +96,12 @@
 | 🌐 **中英双语** | 面板字典中英对齐；错误码有本地化文案 |
 | ⚡ **零构建** | `lib/client.js` 原样交给 `__ModuleLoader__`，没有打包步骤 |
 
+### 🎁 0.7.0 亮点
+
+- 🐋 **渔获卡**：面板顶部一眼看清本次会话的文件数、体积、增删行数，分类份额条的图例直接当筛选用。
+- ✅ **图块即勾选**：点一行就选中，左侧按类型上色的图块翻成勾选；行尾菜单悬停才出现，带图标和文字。
+- 🌊 **交付水位线**：底栏用一根细条显示已交付 / 全部；历史页改成时间线。
+
 ### 🎁 0.6.0 亮点
 
 - 📦 **完整交付包**：历史页可下载「清单包」或「打包文件」，完整包带文件正文，响应头 `X-Whale-Catch-Packed` 报告实际装入数量。
@@ -135,14 +141,14 @@ Desktop 用户走应用内：**设置 → 插件 → 安装**，粘贴下面任�
 
 ```text
 github:Rosynb666/dsh-whale-catch     # GitHub 最新 main
-dsh-whale-catch@0.6.0                # npm 指定版本
+dsh-whale-catch@0.7.0                # npm 指定版本
 ```
 
 非 Desktop 的自建 profile 才用 CLI：
 
 ```sh
 dsh plugin --profile <profile> add github:Rosynb666/dsh-whale-catch
-dsh plugin --profile <profile> add dsh-whale-catch@0.6.0
+dsh plugin --profile <profile> add dsh-whale-catch@0.7.0
 ```
 
 ### 2. 打开面板
