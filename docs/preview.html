@@ -26,7 +26,7 @@
     align-items: stretch;
   }
   #frame {
-    width: 340px;
+    width: 396px;
     overflow: hidden;
     background: #1b1d22;
     border-left: 1px solid rgba(255, 255, 255, 0.06);
@@ -176,6 +176,14 @@
 
   window.fetch = (url, init) => {
     const target = String(url)
+    if (target.includes('/aggregate')) {
+      const totals = { sessions: 3, runs: 5, files: 14, bytes: 8_412_330 }
+      return Promise.resolve({
+        ok: true, status: 200, headers: { get: () => '' },
+        json: () => Promise.resolve({ ok: true, value: { totals } }),
+        blob: () => Promise.resolve(new Blob()),
+      })
+    }
     if (target.includes('/ledger/run')) {
       return Promise.resolve({
         ok: true, status: 200, headers: { get: () => '' },
@@ -272,6 +280,9 @@
     }
     const target = buttons.find((button) => button.textContent === '差异')
     if (target) target.click()
+    // README 的配图说明是「已选中一份示例文件」
+    const first = document.querySelector('.wc-row')
+    if (first) first.click()
   }, 800)
 </script>
 </body>

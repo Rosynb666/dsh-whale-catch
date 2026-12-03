@@ -158,7 +158,7 @@ dsh plugin --profile <profile> remove dsh-whale-catch
 
 ## 🖥️ UI and interactions
 
-The repository sidebar uses the whale mascot shown above. Click a filename to open Document Preview. Select a file to send a short trail of particles toward the selection count. Open **•••** for per-file actions such as copying its path, marking delivery, or viewing an available diff. Turn off **Particles** for a still interface. The sidebar also respects the system’s reduced-motion setting.
+The repository sidebar uses the whale mascot shown above. The catch card at the top shows the file count, size and changed lines for this session; the bar below it shows each kind's share, and its legend doubles as a filter. Click a row to select it (its tile turns into a check), or click the filename to open Document Preview. Open **•••** to preview, view a diff or version, mark delivery or copy the path. The footer waterline is delivered / all files. Colors follow the DSH theme, and the sidebar respects the system’s reduced-motion setting. To work on the UI locally, run `npm run preview` and open http://localhost:4173.
 
 <p align="center"><a href="docs/preview.png"><img src="docs/preview.png" alt="Current session with one example file selected." width="396"></a><br><sub>Current session with one example file selected.</sub></p>
 
